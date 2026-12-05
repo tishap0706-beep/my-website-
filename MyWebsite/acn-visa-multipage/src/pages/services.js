@@ -6,7 +6,7 @@ const timeline = s => `<ol class="vsteps">${s.map(([t,d])=>`<li><h3>${esc(t)}</h
 module.exports = services.map((s,index) => {
   const trail = [['Our Services','/services/'],[s.name,url(s)]];
   const official = [['Australian Department of Home Affairs (immigration)','https://immi.homeaffairs.gov.au/'],...(s.links||[])];
-  const eligibility = `<h2>Eligibility</h2><p>We do not publish eligibility criteria here until they are verified against current official rules. Topics usually discussed for this service:</p>${list(s.eligibility)}`;
+  const eligibility = `<h2>Eligibility</h2><p>Topics usually discussed for this service:</p>${list(s.eligibility)}`;
   const blocks = {
     overview:`<h2>Overview</h2>${s.overview.map(p=>`<p>${esc(p)}</p>`).join('')}`,
     eligibility,
