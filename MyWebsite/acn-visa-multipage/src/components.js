@@ -106,8 +106,22 @@ function form(type){
 const contactInfo = () => `<div class="contact-info reveal">
   <a class="info" href="mailto:${C.email}">${icon('mail')}<span><small>Email</small>${C.email}</span></a>
   <a class="info" href="https://${C.website}">${icon('globe')}<span><small>Website</small>${C.website}</span></a>
-  <div class="info info-solo">${icon('pin')}<span><small>Sydney, Australia</small></span></div>
-  <div class="info info-solo">${icon('pin')}<span><small>Ahmedabad, India</small></span></div>
+  <div class="info info-solo">
+  ${icon('pin')}
+  <span>
+    <small>Sydney, Australia</small>
+    ${C.addressSydney}
+  </span>
+</div>
+
+<div class="info info-solo">
+  ${icon('pin')}
+  <span>
+    <small>Ahmedabad, India</small>
+    ${C.addressAhmedabad}
+  </span>
+</div>
+  
   <div class="info">${icon('temp')}<span><small>Business Hours</small>${C.businessHours}</span></div>
   <a class="btn btn-line" href="https://wa.me/61476180253" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
 </div>`;
