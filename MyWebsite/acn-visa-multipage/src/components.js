@@ -118,7 +118,7 @@ const contactInfo = () => `<div class="contact-info reveal">
   ${icon('pin')}
   <span>
     <small>Ahmedabad, India</small>
-    ${C.addressAhmedabad}
+   
   </span>
 </div>
   
