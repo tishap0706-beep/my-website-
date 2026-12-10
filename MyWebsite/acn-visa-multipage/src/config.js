@@ -8,7 +8,7 @@ module.exports = {
   email: 'globalacnvisaconsultant@gmail.com',
   website: 'www.acnvisaconsultancy.com',
   // Business details and placeholders: use only verified details
-  addressSydney: '[Suite 5, 48 George St, Parramatta, Sydney, Australia]',
+  addressSydney: 'Suite 5, 48 George St, Parramatta, Sydney, Australia',
   addressAhmedabad: '[Ahmedabad office address to be confirmed]',
   businessHours: '10 AM to 6 PM',
   legalName: '[Registered business name to be confirmed]',
